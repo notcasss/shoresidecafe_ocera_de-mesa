@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Catalog | Shoreside Cafe</title>
+
+    <link rel="stylesheet" href="ShoreShideStyle.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>Shoreside Cafe</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="product-catalog.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div id="cart-icon">
+            <i class="bi bi-basket2"></i>
+            <span class="cart-item-count"></span>
+        </div>
+    </nav>
+
+    <!-- Shopping Cart -->
+    <div class="cart">
+        <h2 class="cart-title">Your Cart</h2>
+         <div class="cart-content">
+            <!-- <div class="cart-box">
+                <img src="IMG_2291.png" class="cart-img">
+                <div class="cart-detail">
+                    <h2 class="cart-product-title">Starfish Serenity</h2>
+                    <span class="cart-price">₱4,500</span>
+                    <div class="cart-quantity">
+                        <button id="decrement">-</button>
+                        <span class="number">1</span>
+                        <button id="increment">+</button>
+                </div>
+                <i class="bi bi-trash cart-remove"></i>
+            </div> -->
+        </div>
+        <div class="total">
+            <div class="total-title">Total</div>
+            <div class="total-price">₱0</div>
+        </div>
+        <button class="btn-buy">Buy Now</button>
+        <i class="bi bi-x-circle" id="cart-close"></i>
+    </div>
+
+    <!-- Catalog Header -->
+    <section class="section catalog-header">
+
+        <h1>Explore Our Collection</h1>
+
+        <p>
+            Discover beautiful arrangements inspired by the colors,
+            warmth, and beauty of the seaside.
+        </p>
+
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="section catalog" id="flowers">
+
+        <h2>PASTRIES</h2>
+
+        <p class="catalog-description">
+            Feel the heat of the sun on your tongue
+        </p>
+
+        <!-- Products -->
+        <div class="container catalog-container">
+
+            <div class="product-box" data-category="bouquets">
+
+                <img src="IMG_2291.png" alt="Starfish Serenity">
+
+                <h3 class="product-title">Starfish Serenity</h3>
+
+                <p class="product-description">
+                    One bite'll make you see stars
+                </p>
+
+                <p class="price">₱2500</p>
+
+                <i class="button add-cart">Reel Into Basket</i>
+
+            </div>
+
+
+            <div class="product-box" data-category="bouquets">
+
+                <img src="images (8).jpg" alt="Sandcastle Beach Cake">
+
+                <h3 class="product-title">Sandcastle Beach Cake</h3>
+
+                <p class="product-description">
+                    Flour that crumbles like sand
+                </p>
+
+                <p class="price">₱2750</p>
+
+                <i class="button add-cart">Reel Into Basket</i>
+
+            </div>
+
+
+            <div class="product-box" data-category="bouquets">
+
+                <img src="images (5).jpg" alt="Palm Shores">
+
+                <h3 class="product-title">Palm Shores</h3>
+
+                <p class="product-description">
+                    The taste of the palm trees in your hand.
+                </p>
+
+                <p class="price">₱1650</p>
+
+                <i class="button add-cart">Reel Into Basket</i>
+
+            </div>
+
+            <div class="product-box" data-category="bouquets">
+
+                <img src="Dihh.jpg" alt="Pearl of Vanilla">
+
+                <h3 class="product-title">Pearl of Vanilla</h3>
+
+                <p class="product-description">
+                    The balance of sweet and creamy like the shore
+                </p>
+
+                <p class="price">₱1450</p>
+
+                <i class="button add-cart">Reel Into Basket</i>
+
+            </div>
+
+        </div>
+
+        <section class="section catalog" id="flowers">
+
+            <h2>DRINKS</h2>
+
+            <p class="catalog-description">
+                Washing all down like the Waves
+            </p>
+
+            <!-- Products -->
+            <div class="container catalog-container">
+
+                <div class="product-box" data-category="bouquets">
+
+                    <img src="Twisted Rum Punch.jpg" alt="Sunset Shore">
+
+                    <h3 class="product-title">Sunset Shore</h3>
+
+                    <p class="product-description">
+                        Feel the heat of the sun on your tongue
+                    </p>
+
+                    <p class="price">1500</p>
+
+                    <i class="button add-cart">Reel Into Basket</i>
+
+                </div>
+
+
+                <div class="product-box" data-category="bouquets">
+
+                    <img src="lillife.jpg" alt="Coconut Waves">
+
+                    <h3 class="product-title">Coconut Waves</h3>
+
+                    <p class="product-description">
+                        A plain yet refreshing drink
+                    </p>
+
+                    <p class="price">₱500</p>
+
+                    <i class="button add-cart">Reel Into Basket</i>
+
+                </div>
+
+
+                <div class="product-box" data-category="bouquets">
+
+                    <img src="Bautura racoritoare.jpg" alt="Island Haze">
+
+                    <h3 class="product-title">Island Haze</h3>
+
+                    <p class="product-description">
+                        Strawberry jammed milk goodness
+                    </p>
+
+                    <p class="price">₱1650</p>
+
+                    <i class="button add-cart">Reel Into Basket</i>
+
+                </div>
+
+                <div class="product-box" data-category="bouquets">
+
+                    <img src="Bebida refrescante.jpg" alt="Caribbean Kiss">
+
+                    <h3 class="product-title">Caribbean Kiss</h3>
+
+                    <p class="product-description">
+                        Tangy like the sea air
+                    </p>
+
+                    <p class="price">₱1650</p>
+
+                    <i class="button add-cart">>Reel Into Basket</i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer id="contact">
+
+            <h2>SHORESIDE CAFE🐚</h2>
+
+            <p>Email: coveisinthehouse@gmail.com</p>
+
+            <p>Instagram Orders are available.</p>
+
+            <p>2026 Shoreside Cafe. All rights reserved.</p>
+
+        </footer>
+
+
+        <!-- JavaScript -->
+        <script src="script.js"></script>
+        <script src="catalog.js"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js">
+        </script>
+
+</body>
+
+</html>

@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shoreside Cafe</title>
+
+    <link rel="stylesheet" href="ShoreShideStyle.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+        crossorigin="anonymous">
+
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+        crossorigin="anonymous">
+    </script>
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>Shoreside Cafe</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="product-catalog.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div id="cart-icon">
+            <i class="bi bi-basket2"></i>
+            <span class="cart-item-count"></span>
+        </div>
+    </nav>
+
+
+    <!-- SHOPPING CART -->
+    <!-- CART ITEMS WILL APPEAR HERE -->
+    <div class="cart">
+        <h2 class="cart-title">Your Cart</h2>
+         <div class="cart-content">
+            <!-- <div class="cart-box">
+                <img src="IMG_2291.png" class="cart-img">
+                <div class="cart-detail">
+                    <h2 class="cart-product-title">Starfish Serenity</h2>
+                    <span class="cart-price">₱4,500</span>
+                    <div class="cart-quantity">
+                        <button id="decrement">-</button>
+                        <span class="number">1</span>
+                        <button id="increment">+</button>
+                </div>
+                <i class="bi bi-trash cart-remove"></i>
+            </div> -->
+        </div>
+        <div class="total">
+            <div class="total-title">Total</div>
+            <div class="total-price">₱0</div>
+        </div>
+        <button class="btn-buy">Buy Now</button>
+        <i class="bi bi-x-circle" id="cart-close"></i>
+    </div>
+    <!-- END OF SHOPPING CART -->
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div>
+            <h1>A Taste of the Ocean, Right in Your Home.</h1>
+
+            <p>Treats made for you, from the love of the shore.</p>
+
+            <a href="product-catalog.html" class="button">Shop Now</a>
+        </div>
+
+        <img src="Screenshot 2026-07-14 203604_20261109_140003_0000.png"
+            alt="Pastry Banner">
+
+    </section>
+
+
+    <!-- TREATS / CATEGORIES -->
+    <section class="section treats">
+
+        <h2>Our Finest Delicasies</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="pastries part.jpg" alt="Pastries">
+                <h3>Pastries</h3>
+                <p>Warm as the Sun.</p>
+            </div>
+
+            <div class="card">
+                <img src="coffee in beach.jpg" alt="Coffee">
+                <h3>Coffees</h3>
+                <p>Strong as Waves.</p>
+            </div>
+
+            <div class="card">
+                <img src="🥥 Tropical Sunshine Smoothie.jpg" alt="Featured product">
+                <h3>Juice</h3>
+                <p>Tangy as the Sea Breeze.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BESTSELLERS -->
+    <section class="section bestsellers">
+
+        <h2>Best-Selling Items</h2>
+
+        <div class="product-content">
+
+            <div class="product-box">
+                <img src="IMG_2291.png" alt="Starfish Serenity">
+
+                <h3 class="product-title">Starfish Serenity</h3>
+
+                <p class="price">₱4500</p>
+
+                <i class="button add-cart">Reel Into Basket</i>
+            </div>
+
+
+            <div class="product-box">
+                <img src="images (8).jpg" alt="Sandcastle Beach Cake">
+
+                <h3 class="product-title">Sandcastle Beach Cake</h3>
+
+                <p class="price">₱3750</p>
+
+                <i class="button add-cart">Reel Into Basket</i>
+            </div>
+
+
+            <div class="product-box">
+                <img src="images (5).jpg" alt="Palm Shores">
+
+                <h3 class="product-title">Palm Shores</h3>
+
+                <p class="price">₱1650</p>
+
+                <i class="button add-cart">Reel Into Basket</i>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT US -->
+    <section class="section about" id="about">
+
+        <h2>About Shoreside Cafe</h2>
+
+        <p>
+            A cafe that dedicate it's work for the ocean
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>SHORESIDE CAFE</h2>
+
+        <p>Email: coveisinthehouse@gmail.com</p>
+
+        <p>Instagram Orders are available.</p>
+
+        <p>2026 Shoreside Cafe. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
